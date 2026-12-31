@@ -62,7 +62,7 @@ Typo Edit is built with its community. **Your comment becomes the next update** 
 ## 📲 How to Install
 
 1. Tap **[Download the Latest Version](https://github.com/upgamer042-oss/typo-edit-app-releases/releases/latest)** above.
-2. On the Releases page, download the `Typo-Edit-v1.0.4.apk` file under **Assets**.
+2. On the Releases page, download the `TypoEdit-v1.0.4.apk` file under **Assets**.
 3. Open the downloaded APK on your Android phone.
 4. If Android asks, allow **Install from unknown sources** / **Install anyway** for your browser or file manager.
 5. Tap **Install**, wait for it to finish, then open **Typo Edit** and start creating.
